@@ -1,0 +1,6 @@
+{
+  "name": "Luki Charms",
+  "description": "An ultra-luxury, premium and elegant e-commerce website for the handmade bracelet brand Luki Charms, featuring beautiful collections, shopping cart, wishlist, SEO optimization, and a comprehensive admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
